@@ -1,0 +1,39 @@
+$primary-color-red:#C11439;
+$primary-color-red-light:#DB1641;
+$primary-color-red-darkest:#DB16413C;
+$primary-color-red-dark:#A81132;
+// #C11439
+$secondary-color-pink:#FFE6EA;
+
+$primary-color-black:#322B2B;
+$secondary-color-black:#282829;
+$tertiary-color-black:#2B2D2E;
+
+$primary-color-white:#FFFFFF;
+$secondary-color-white:#EEEEEE;
+$tertiary-color-white:#ECEDED;
+
+$primary-color-grey:#636466;
+$secondary-color-grey:#636466;
+$tertiary-color-grey:#4D4D4F;
+// #636466
+
+
+$color-blue:#4092DF;
+$color-green:#71A50C;
+
+[disabled = "true"]{
+    color: $primary-color-grey !important;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
